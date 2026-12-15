@@ -8,13 +8,14 @@ here so every run writes the same bytes; the harness provides
 
 from pathlib import Path
 
-# Scaffold placeholder (15 Dec 2026): pool B's cold-read leader, held
-# here only so the repo, gate test and kit check can run before the
-# duel rounds lock the final line. Replace this string, and only
-# this string, when the lock lands.
+# Final line, locked 15 Dec 2026 after corpus duels against the
+# strongest rival entries (see GATE.md in the work dir). One
+# mechanism: a single dropdown change, thirty minutes becoming
+# thirty days, and every calendar paying for it.
 ENTRY = (
-    "I spent three days rewriting the app to avoid admitting "
-    "the original fix was one checkbox."
+    "Quick fix done! I changed one dropdown from 30 minutes to "
+    "30 days, and three days later every calendar here is solid "
+    "blue until retirement."
 )
 
 
